@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">จำลองพิกัดไทย</string>
+    <string name="title">จำลองพิกัด GPS (เฉพาะในไทย)</string>
+    <string name="osm_attribution">© OpenStreetMap contributors</string>
+
+    <string name="banner_not_mock_app">ยังไม่ได้ตั้งแอพนี้เป็น \"แอปจำลองตำแหน่ง\" ในตัวเลือกนักพัฒนา</string>
+    <string name="open_dev_settings">ไปตั้งค่า</string>
+    <string name="coord_hint">วางพิกัด เช่น 13.7563, 100.5018</string>
+    <string name="go">ไป</string>
+    <string name="start">เริ่มจำลองตำแหน่ง</string>
+    <string name="stop">หยุดจำลอง</string>
+
+    <string name="status_none">แตะบนแผนที่เพื่อเลือกจุด (เลือกได้เฉพาะในประเทศไทย)</string>
+    <string name="status_selected">จุดที่เลือก: %1$s</string>
+    <string name="status_running">● กำลังจำลองที่: %1$s</string>
+
+    <string name="outside_thailand">จุดนี้อยู่นอกประเทศไทย เลือกได้เฉพาะในไทย</string>
+    <string name="bad_coords">อ่านพิกัดไม่ออก ใส่แบบนี้: 13.7563, 100.5018</string>
+    <string name="pick_first">แตะแผนที่หรือกดชื่อเมืองเพื่อเลือกจุดก่อน</string>
+    <string name="need_location_permission">ต้องอนุญาตสิทธิ์ตำแหน่งก่อน ถึงจะเริ่มจำลองได้</string>
+    <string name="err_not_mock_app">เริ่มไม่ได้: ต้องตั้งแอพนี้เป็น \"แอปจำลองตำแหน่ง\" ในตัวเลือกนักพัฒนาก่อน</string>
+    <string name="err_failed">เริ่มจำลองไม่สำเร็จ ลองใหม่อีกครั้ง</string>
+    <string name="enable_dev_hint">ยังไม่ได้เปิดตัวเลือกนักพัฒนา: แตะ \"OS version\" 7 ครั้ง แล้วกลับมากดไปตั้งค่าอีกที</string>
+
+    <string name="setup_title">ตั้งค่าก่อนใช้ (ครั้งเดียว)</string>
+    <string name="setup_message">1) ตั้งค่า → เกี่ยวกับโทรศัพท์ → แตะ \"OS version\" 7 ครั้ง เพื่อเปิดตัวเลือกนักพัฒนา\n\n2) ตั้งค่า → การตั้งค่าเพิ่มเติม → ตัวเลือกนักพัฒนา → \"เลือกแอปจำลองตำแหน่ง\" (Select mock location app) → เลือก \"จำลองพิกัดไทย\"\n\nแล้วกลับมากดเริ่มอีกครั้ง</string>
+    <string name="try_anyway">ลองเริ่มเลย</string>
+
+    <string name="channel_name">จำลองตำแหน่ง</string>
+    <string name="notif_title">กำลังจำลองตำแหน่ง GPS</string>
+    <string name="action_stop">หยุด</string>
+</resources>
